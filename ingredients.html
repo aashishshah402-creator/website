@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="GSC_VERIFICATION_CODE_PLACEHOLDER" />
+  <!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GA_MEASUREMENT_ID_PLACEHOLDER"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GA_MEASUREMENT_ID_PLACEHOLDER');
+</script>
+  <link rel="icon" type="image/png" href="favicon-32x32.png"/>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Himalayan Ingredient Library — Kenne's Botanical Compendium</title>
+
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#152615" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kenne.com.np/ingredients.html" />
+  <meta property="og:title" content="Himalayan Ingredient Library — Kenne's Botanical Compendium" />
+  <meta property="og:description" content="Explore Nepal's high-altitude botanical compendium. Discover cold-pressed oils, wild butter lipids, raw waxes, essential oils, and herbal powders." />
+  <meta property="og:image" content="https://www.kenne.com.np/og-image.jpg" />
+  <meta property="og:site_name" content="Kenne's" />
+  <meta property="og:locale" content="en_US" />
+  
+  <meta name="description" content="Explore Nepal's high-altitude botanical compendium. Discover cold-pressed oils, wild butter lipids, raw waxes, essential oils, and herbal powders."/>
+  <link rel="canonical" href="https://www.kenne.com.np/ingredients.html"/>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Security Layer -->
+  <link rel="stylesheet" href="security.css" />
+  <script src="security.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+  <nav>
+    <!-- Row 1: Logo centred, cart + hamburger pinned right -->
+    <div class="nav-top">
+      <div class="logo" onclick="window.location.href='index.html#home'">
+        <span class="logo-main"><em>kennebis</em>.hemp</span>
+      </div>
+      <div class="nav-cart-wrap">
+        <div class="cart-ico" onclick="window.location.href='index.html#checkout'" aria-label="Cart">
+          🛒<span class="cart-n" id="cn">0</span>
+        </div>
+        <button class="ham" id="ham" onclick="document.getElementById('mob').classList.toggle('on');this.classList.toggle('x')" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Row 2: All nav links centred -->
+    <div class="nav-links" id="nl">
+      <a class="nb" href="index.html#about">Our Story</a>
+      <span class="nav-sep"></span>
+      <div class="nb-drop" id="explore-drop">
+        <button onclick="window.location.href='index.html#shop'" id="explore-btn">Our Products ▾</button>
+        <div class="nb-menu" id="explore-menu">
+          <!-- header bar -->
+          <div class="nb-menu-header">
+            <span>🌿 The Collection</span>
+            <strong>28 Products · 6 Categories</strong>
+          </div>
+          <!-- 2-col category grid -->
+          <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--border)">
+            <a class="nb-cat" href="index.html#shop-face">
+              <div class="nb-cat-ico">🌿</div>
+              <div class="nb-cat-info">
+                <div class="nb-cat-name">Face Care</div>
+                <div class="nb-cat-desc">Serums · Creams · Toners · Balms</div>
+              </div>
+              <span class="nb-cat-arrow">›</span>
+            </a>
+            <a class="nb-cat" href="index.html#shop-lip" style="border-left:1px solid var(--border)">
+              <div class="nb-cat-ico">💚</div>
+              <div class="nb-cat-info">
+                <div class="nb-cat-name">Lip Care</div>
+                <div class="nb-cat-desc">Butters · Balms · Elixirs</div>
+              </div>
+              <span class="nb-cat-arrow">›</span>
+            </a>
+            <a class="nb-cat" href="index.html#shop-hair" style="border-top:1px solid var(--border)">
+              <div class="nb-cat-ico">🌱</div>
+              <div class="nb-cat-info">
+                <div class="nb-cat-name">Hair Care</div>
+                <div class="nb-cat-desc">Oils · Masks · Serums · Mists</div>
+              </div>
+              <span class="nb-cat-arrow">›</span>
+            </a>
+            <a class="nb-cat" href="index.html#shop-body" style="border-top:1px solid var(--border);border-left:1px solid var(--border)">
+              <div class="nb-cat-ico">🧴</div>
+              <div class="nb-cat-info">
+                <div class="nb-cat-name">Body Care</div>
+                <div class="nb-cat-desc">Butters · Scrubs · Lotions</div>
+              </div>
+              <span class="nb-cat-arrow">›</span>
+            </a>
+            <a class="nb-cat" href="index.html#shop-feet" style="border-top:1px solid var(--border)">
+              <div class="nb-cat-ico">🦶</div>
+              <div class="nb-cat-info">
+                <div class="nb-cat-name">Feet Care</div>
+                <div class="nb-cat-desc">Repair Creams · Foot Butter · Soak Salts</div>
+              </div>
+              <span class="nb-cat-arrow">›</span>
+            </a>
+            <a class="nb-cat" href="index.html#shop-soap" style="border-top:1px solid var(--border);border-left:1px solid var(--border)">
+              <div class="nb-cat-ico">🧼</div>
+              <div class="nb-cat-info">
+                <div class="nb-cat-name">Soaps</div>
+                <div class="nb-cat-desc">Cold Processed & Herbal Bars</div>
+              </div>
+              <span class="nb-cat-arrow">›</span>
+            </a>
+          </div>
+          <!-- footer row -->
+          <a class="nb-all" href="index.html#shop">
+            <span>Browse the full collection</span>
+            <strong>All 28 Products →</strong>
+          </a>
+        </div>
+      </div>
+      <span class="nav-sep"></span>
+      <a class="nb" href="ingredients.html" style="color:var(--fern)">Ingredients Library</a>
+      <span class="nav-sep"></span>
+      <a class="nb" href="index.html#blog">Our Blogs</a>
+      <span class="nav-sep"></span>
+      <a class="nb" href="become-a-retailer.html">Our Retailers</a>
+      <span class="nav-sep"></span>
+      <a class="nb" href="index.html#team">Our Team</a>
+      <span class="nav-sep"></span>
+      <a class="nb" href="contact.html">Connect With Us</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mob" id="mob">
+    <button onclick="document.getElementById('msub').classList.toggle('on')">Our Products ▾</button>
+    <div class="mob-sub" id="msub">
+      <a href="index.html#shop">All Products</a>
+      <a href="index.html#shop-face">Face Care</a>
+      <a href="index.html#shop-lip">Lip Care</a>
+      <a href="index.html#shop-hair">Hair Care</a>
+      <a href="index.html#shop-body">Body Care</a>
+      <a href="index.html#shop-feet">Feet Care</a>
+      <a href="index.html#shop-soap">Soaps</a>
+    </div>
+    <a href="index.html#about">Our Story</a>
+    <a href="ingredients.html">Ingredients Library</a>
+    <a href="index.html#blog">Our Blogs</a>
+    <a href="become-a-retailer.html">Our Retailers</a>
+    <a href="index.html#team">Our Team</a>
+    <a href="contact.html">Connect With Us</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="ing-hero">
+    <div class="ew">🌿 Botanical Compendium</div>
+    <h1 class="H1-sub">Himalayan <i>Ingredient Library</i></h1>
+    <p class="ing-hero-p">
+      Discover the pure, wild-harvested botanicals, high-altitude alpine butters, raw beeswax, and essential oils powering Kenne's high-altitude skincare formulations.
+    </p>
+
+    <!-- Search Input -->
+    <div class="ing-search-wrap">
+      <span class="ing-search-ico">🔍</span>
+      <input type="text" id="ing-search" class="ing-search-input" placeholder="Search ingredient, botanical name, benefit or region..." oninput="searchIngredientLibrary(this.value)" />
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="ing-lib-tabs">
+      <button class="ing-tab active" data-cat="all" onclick="filterIngredientLibrary('all', this)">✨ All Ingredients</button>
+      <button class="ing-tab" data-cat="butters" onclick="filterIngredientLibrary('butters', this)">🧈 Butters</button>
+      <button class="ing-tab" data-cat="waxes" onclick="filterIngredientLibrary('waxes', this)">🐝 Waxes</button>
+      <button class="ing-tab" data-cat="oils" onclick="filterIngredientLibrary('oils', this)">🌿 Oils</button>
+      <button class="ing-tab" data-cat="essential_oils" onclick="filterIngredientLibrary('essential_oils', this)">💧 Essential Oils</button>
+      <button class="ing-tab" data-cat="extracts" onclick="filterIngredientLibrary('extracts', this)">🍃 Herbal Extracts &amp; Infusions</button>
+      <button class="ing-tab" data-cat="powders" onclick="filterIngredientLibrary('powders', this)">🍵 Herb Powders</button>
+    </div>
+  </section>
+
+  <!-- GRID -->
+  <section class="ing-grid-sec">
+    <div id="ing-lib-grid" class="ing-lib-grid"></div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="ing-modal-overlay" class="ing-modal-overlay" onclick="if(event.target===this)closeIngredient()">
+    <div class="ing-modal-box" id="ing-modal-inner"></div>
+  </div>
+
+    <!-- FOOTER -->
+  <footer>
+    <div class="ft-inner">
+      <div class="ft-cols">
+        <div>
+          <div class="ft-brand-name"><em>kennebis</em><span>.hemp</span></div>
+          <p class="ft-tagline">SKINCARE YOU CAN EAT.</p>
+          <p class="ft-desc">We're not following beauty trends. We're creating skincare that truly works for Nepali skin — using ingredients Nepal is proud of.</p>
+          <div class="ft-socials">
+            <a class="ft-social-btn soc-ig" href="https://instagram.com/kennebis.hemp" target="_blank" rel="noopener" aria-label="Instagram" style="background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.5" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#fff"/></svg></a>
+            <a class="ft-social-btn soc-fb" href="https://facebook.com/kennebis.hemp" target="_blank" rel="noopener" aria-label="Facebook" style="background:#1877f2"><svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a class="ft-social-btn soc-tt" href="https://tiktok.com/@kennebis.hemp" target="_blank" rel="noopener" aria-label="TikTok" style="background:#010101"><svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.95a8.16 8.16 0 004.78 1.53V7.03a4.85 4.85 0 01-1.01-.34z"/></svg></a>
+            <a class="ft-social-btn soc-wa" href="https://wa.me/9779705205323" target="_blank" rel="noopener" aria-label="WhatsApp" style="background:#25d366"><svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+            <a class="ft-social-btn soc-gm" href="https://mail.google.com/mail/?view=cm&fs=1&to=kennebis.info@gmail.com" target="_blank" rel="noopener" aria-label="Gmail" style="background:#ea4335"><svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+          </div>
+        </div>
+        <div class="ft-col">
+          <h4 class="ft-col-title">Our Products</h4>
+          <ul class="ft-links">
+            <li><a href="index.html#shop">Shop All</a></li>
+            <li><a href="index.html#shop-new">New Arrivals</a></li>
+            <li><a href="index.html#shop-best">Best Sellers</a></li>
+            <li><a href="index.html#shop-gift">Gift Sets</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4 class="ft-col-title">Our World</h4>
+          <ul class="ft-links">
+            <li><a href="index.html#about">Our Story</a></li>
+            <li><a href="index.html#blog">Blog</a></li>
+            <li><a href="manufacturing.html">Manufacturing Process</a></li>
+            <li><a href="index.html#press">Press & Media</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4 class="ft-col-title">Business</h4>
+          <ul class="ft-links">
+            <li><a href="index.html#mfg">Contract Manufacturing</a></li>
+            <li><a href="become-a-retailer.html">Become a Retailer</a></li>
+            <li><a href="contact.html">Wholesale</a></li>
+            <li><a href="index.html#shop-corporate">Corporate Gifting</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4 class="ft-col-title">Customer Care</h4>
+          <ul class="ft-links">
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="shipping-policy.html">Shipping Policy</a></li>
+            <li><a href="refund-policy.html">Returns & Refunds</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms & Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-bottom">
+        <p class="ft-copy">Â© 2026 kennebis.hemp | All Rights Reserved | Designed & Developed By <a href="https://www.instagram.com/brandakaradigital/" target="_blank" rel="noopener">Brand Akara</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const INGREDIENT_LIBRARY_DATA = [
+      { id: 102, name: "Chuiri Butter (Unfiltered)", botanical: "Diploknema butyracea", category: "butters", categoryLabel: "🧈 Butter", source: "🏔️ Jajarkot & Karnali Region, Nepal", skinType: "All Skin Types • Extreme Dryness • Calloused Skin", desc: "Hand-extracted from wild Chuiri trees deep in Karnali's forests. Outperforms shea butter in moisturizing power, heals chronic dryness, and leaves a velvet-smooth barrier.", summary: "Hand-extracted from wild Chuiri trees deep in Karnali's mountain forests. Outperforms imported shea butter in emolliency and moisture retention per gram. Heals chronic dryness and leaves a velvet-smooth protective barrier on skin.", benefits: ["Rich in stearic and oleic fatty acids for deep skin lipid barrier repair", "Outperforms shea butter in emolliency and moisture retention per gram", "Soothes extremely dry, calloused, cracked, or wind-damaged skin", "Pure, wild-harvested, and unfiltered to retain all natural plant sterols"], tags: ["Wild Harvested", "Unfiltered", "Barrier Repair"] },
+      { id: 202, name: "Wild Chiuri & Kokum Blend Butter", botanical: "Diploknema butyracea & Garcinia indica", category: "butters", categoryLabel: "🧈 Butter", source: "🏔️ Pyuthan & Rolpa, Nepal", skinType: "Normal to Dry • Rough Texture • Barrier Restoration", desc: "A rich synergistic blend of wild Chiuri seed butter and Kokum butter. Provides a non-comedogenic structure that melts effortlessly on skin contact.", summary: "A rich synergistic blend of wild Chiuri seed butter and Kokum butter. Provides a non-comedogenic structure that melts effortlessly on skin contact to restore elasticity and seal essential lipids.", benefits: ["Non-comedogenic butter matrix that won't clog pores", "High concentrations of essential fatty acids and antioxidants", "Locks in moisture for over 24 hours in dry weather conditions", "Softens rough elbows, knees, and body skin texture"], tags: ["Pure Botanical", "Non-Comedogenic", "Deep Moisture"] },
+      { id: 104, name: "Yak Ghee (High-Altitude)", botanical: "Bos mutus lipid render", category: "butters", categoryLabel: "🧈 Butter / Lipid", source: "🏔️ Rasuwa & Taplejung, Nepal (above 4,000m)", skinType: "Dry • Wind-Damaged • Chapped Lips & Heels", desc: "Slow-rendered from milk of free-grazing yaks above 4,000m. Packed with bioavailable fat-soluble vitamins A, D, E, K2 and butyric acid.", summary: "Slow-rendered from the milk of grass-fed yaks grazing above 4,000m in the Himalayas. Intensely nourishes dry, altitude-stressed skin and repairs cracked lips and hands with rich, bioavailable skin nutrients.", benefits: ["Dense in bioavailable fat-soluble Vitamins A, D, E, and K2", "Rich in conjugated linoleic acid (CLA) and skin-healing butyric acid", "Intensely repairs cracked lips, dry heels, and rough skin patches", "Sourced from grass-fed alpine yaks grazing on high-altitude medicinal herbs"], tags: ["High Altitude", "Ayurvedic Lipid", "Vitamin Rich"] },
+      { id: 105, name: "Sheep Ghee (High Pasture)", botanical: "Ovis aries lipid churn", category: "butters", categoryLabel: "🧈 Butter / Lipid", source: "🏔️ Taplejung, Dolpa & Humla (via Boju Store)", skinType: "Sensitive • Weathered • Dehydrated Skin", desc: "Pure, slow-churned sheep ghee sourced from pristine high pastures. Highly compatible with human skin lipids, restoring softness and vitality.", summary: "Pure, slow-churned sheep ghee sourced from the high pastures of Taplejung, Dolpa, and Humla in collaboration with Boju Store. Highly compatible with human sebum, it deeply moisturizes and restores vitality to dry, weathered skin.", benefits: ["Rich in fat-soluble vitamins (A, D, E, K) for natural skin rejuvenation", "Deeply penetrating lipids that mimic the skin's natural barrier", "Soothes wind-chafed, dry, and sensitive skin in extreme climates", "Ethically sourced in partnership with traditional mountain herders"], tags: ["Pasture Sourced", "Sebum Mimicking", "Ultra Soothing"] },
+      { id: 103, name: "Wild Himalayan Beeswax", botanical: "Apis laboriosa cera", category: "waxes", categoryLabel: "🐝 Wax", source: "🏔️ Achham & Lamjung, Nepal", skinType: "All Skin Types • Protective Shield", desc: "Harvested from wild apiaries in Achham & Lamjung flower valleys. Forms a breathable protective film that locks in moisture without clogging pores.", summary: "Harvested from wild cliff and forest apiaries in Achham and Lamjung flower valleys. Forms a breathable, lightweight protective film on skin that guards against environmental stress and locks in active plant botanicals.", benefits: ["Forms a breathable, lightweight protective film on the skin surface", "Locks in moisture without clogging pores or trapping sweat", "Contains natural anti-inflammatory, antibacterial, and soothing agents", "Perfect texture-giver and barrier shield for all-season skin repair"], tags: ["Wild Apiary", "Breathable Shield", "Antibacterial"] },
+      { id: 206, name: "High-Altitude Alpine Floral Wax", botanical: "Rhododendron & Wild Flora Cera", category: "waxes", categoryLabel: "🐝 Wax", source: "🏔️ Solukhumbu, Nepal", skinType: "Chapped Skin • Lip Care • Wind Protection", desc: "Natural wax extracted from high-altitude wild blossoms. Seals active botanicals into the epidermis while protecting skin from harsh mountain winds.", summary: "Natural floral wax extracted from wild high-altitude blossoms in Solukhumbu. Seals active botanicals into skin layers and provides superior moisture sealing in cold or windy weather.", benefits: ["Gentle natural wax with delicate floral micro-nutrients", "Enhances product texture and skin slip", "Shields lips and cheeks from cold wind chafing", "Sustainably harvested alongside seasonal mountain blooms"], tags: ["Alpine Botanical", "Protective Seal", "Natural Texture"] },
+      { id: 101, name: "Hemp Seed Oil (Cold-Pressed)", botanical: "Cannabis sativa L. seed oil", category: "oils", categoryLabel: "🌿 Oil", source: "🏔️ Bajhang & Karnali Superzone, Nepal", skinType: "All Skin Types • Acne-Prone • Redness & Irritation", desc: "Cold-pressed from high-altitude hemp grown in Bajhang and Karnali. Regulates sebum, seals the moisture barrier, and delivers deep non-comedogenic hydration.", summary: "Cold-pressed from high-altitude hemp grown in Bajhang and the Karnali valleys. Regulates sebum production, seals the moisture barrier, and delivers deep hydration without clogging pores.", benefits: ["Rich in Omega-6 and Omega-3 fatty acids (near-perfect 3:1 ratio)", "Deeply moisturizes without clogging pores (non-comedogenic)", "Soothes inflammation, redness, and irritation with GLA", "Acts as a powerful antioxidant skin shield against environmental stress"], tags: ["Cold-Pressed", "3:1 Omega Ratio", "Non-Comedogenic"] },
+      { id: 208, name: "Wild Apricot Kernel Oil", botanical: "Prunus armeniaca (Dhatelo/Chuli)", category: "oils", categoryLabel: "🌿 Oil", source: "🏔️ Mustang & Jumla, Nepal", skinType: "Dull • Mature • Dehydrated Skin", desc: "Extracted from wild Himalayan apricot kernels. Ultra-lightweight oil high in Oleic and Linoleic acids that restores youthful radiance.", summary: "Extracted from wild Himalayan apricot kernels gathered in Mustang and Jumla. Ultra-lightweight and rapidly absorbed, it restores natural radiance and softens fine lines without leaving a heavy residue.", benefits: ["High concentration of Vitamin E and essential fatty acids", "Fades dullness and improves skin tone luminosity", "Rapidly absorbs to leave skin silky and velvety smooth", "Gentle enough for delicate facial and under-eye skin"], tags: ["Wild Harvested", "Radiance Boosting", "Lightweight"] },
+      { id: 209, name: "Dhatelo Seed Oil", botanical: "Prinsepia utilis Royle", category: "oils", categoryLabel: "🌿 Oil", source: "🏔️ Dolpa & Karnali, Nepal", skinType: "Dry • Stressed • Sensitive Skin", desc: "Pressed from rare high-altitude Prinsepia seeds. Packed with protective phytosterols that promote skin elasticity and repair.", summary: "Pressed from rare high-altitude Prinsepia seeds native to Dolpa and Karnali. Known in traditional mountain medicine for strengthening skin resilience and relieving deep dryness.", benefits: ["Rich in phytosterols and natural essential fatty acids", "Promotes skin elasticity and firmness", "Soothes itching and tightness caused by arid mountain climates", "Hand-pressed using traditional stone mills"], tags: ["Traditional Cold-Press", "Phytosterol Rich", "Elasticity Boost"] },
+      { id: 210, name: "Sea Buckthorn Fruit & Seed Oil", botanical: "Hippophae rhamnoides", category: "oils", categoryLabel: "🌿 Oil", source: "🏔️ Manang & Mustang, Nepal", skinType: "Aging • Damaged • Hyperpigmented Skin", desc: "A golden-orange superfood oil loaded with rare Omega-7 and Vitamin C. Accelerates cellular turnover and rejuvenates skin tissue.", summary: "Vibrant golden-orange oil extracted from wild sea buckthorn berries in Manang and Mustang. Contains rare Omega-7 (palmitoleic acid) and potent antioxidants to accelerate skin renewal.", benefits: ["Contains rare Omega-7 fatty acid for rapid tissue regeneration", "Potent antioxidant boost with natural Vitamin C and carotenoids", "Accelerates recovery of scar tissue and UV-damaged skin", "Imparts a natural golden radiance to skin"], tags: ["Omega-7 Superfood", "Tissue Repair", "Cellular Renewal"] },
+      { id: 211, name: "Wild Walnut Oil", botanical: "Juglans regia", category: "oils", categoryLabel: "🌿 Oil", source: "🏔️ Rukum & Jumla, Nepal", skinType: "Dry • Flaky • Environmentally Stressed", desc: "Rich in linoleic acid and polyphenols. Fights free radical damage and deeply hydrates dry or rough skin patches.", summary: "Cold-pressed from wild Himalayan walnuts in Rukum and Jumla. Abundant in polyphenols and B-vitamins that protect skin cells from oxidative stress and environmental toxins.", benefits: ["Abundant in natural polyphenols and antioxidant compounds", "Reinforces the lipid barrier against pollution and sun damage", "Softens rough body skin and restores suppleness", "Sourced from wild mountain walnut groves"], tags: ["Polyphenol Rich", "Antioxidant Shield", "Deep Hydration"] },
+      { id: 212, name: "Himalayan Rhododendron Anthopogon Oil", botanical: "Rhododendron anthopogon (Sunpati)", category: "essential_oils", categoryLabel: "💧 Essential Oil", source: "🏔️ Langtang & Gosaikunda, Nepal", skinType: "Stressed • Dull • Irritated Skin", desc: "Steam-distilled from sacred Himalayan Sunpati leaves. Purifies skin, calms inflammation, and offers a calming herbal aroma.", summary: "Steam-distilled from wild Sunpati leaves harvested in high-altitude Langtang and Gosaikunda. Prized in Himalayan wellness traditions for its purifying, skin-toning, and mood-soothing virtues.", benefits: ["Natural antibacterial and skin-purifying properties", "Tones skin texture and reduces redness", "Calming aromatic profile that relaxes mind and body", "Distilled sustainably by mountain forest cooperatives"], tags: ["Steam-Distilled", "Sacred Botanical", "Purifying"] },
+      { id: 213, name: "Spikenard (Jatamansi) Essential Oil", botanical: "Nardostachys jatamansi", category: "essential_oils", categoryLabel: "💧 Essential Oil", source: "🏔️ Humla & Mugu, Nepal", skinType: "Sensitive • Inflamed • Mature Skin", desc: "Legendary Ayurvedic root oil from high-altitude Humla. Deeply soothing, grounding, and anti-inflammatory for distressed skin.", summary: "Steam-distilled from wild Jatamansi roots harvested above 3,500m in Humla and Mugu. A legendary restorative oil that calms severe irritation, reduces inflammation, and balances skin flora.", benefits: ["Potent anti-inflammatory action for sensitive or distressed skin", "Deeply grounding, woody aroma that soothes skin and senses", "Supports cellular repair and calms skin redness", "Ethically wildcrafted in high alpine regions"], tags: ["Ayurvedic Elixir", "Grounding Aroma", "Anti-Inflammatory"] },
+      { id: 214, name: "Himalayan Chamomile Essential Oil", botanical: "Matricaria chamomilla", category: "essential_oils", categoryLabel: "💧 Essential Oil", source: "🏔️ Terai & Mid-Hills, Nepal", skinType: "Redness-Prone • Sensitive • Sun-Exposed", desc: "Rich in bisabolol and chamazulene. Provides immediate soothing comfort to reactive, sun-exposed, or irritated skin.", summary: "Distilled from fresh Himalayan chamomile blossoms. High in natural bisabolol and chamazulene, delivering instant relief to reactive, sunburned, or inflamed skin.", benefits: ["Instant relief for skin irritation, itching, and redness", "High bisabolol content supports natural wound healing", "Gentle enough for sensitive and reactive skin types", "Pure steam distillate with clean floral notes"], tags: ["Bisabolol Rich", "Instant Relief", "Calming"] },
+      { id: 215, name: "Wild Lemongrass & Citronella Oil", botanical: "Cymbopogon citratus", category: "essential_oils", categoryLabel: "💧 Essential Oil", source: "🏔️ Chitwan & Gorkha, Nepal", skinType: "Oily • Blemish-Prone • Combination Skin", desc: "Refreshing botanical astringent. Clarifies clogged pores, balances oiliness, and leaves a crisp herbal aroma.", summary: "Extracted from organic lemongrass cultivated in Chitwan and Gorkha. Acts as a natural skin tonic that refines pores, balances excess sebum, and invigorates skin.", benefits: ["Natural astringent that minimizes the appearance of pores", "Balancing properties for oily and combination skin", "Antimicrobial action that keeps skin clear", "Crisp, uplifting citrus-herbal fragrance"], tags: ["Pore Refining", "Sebum Control", "Invigorating"] },
+      { id: 216, name: "Himalayan Chamomile Flower Infusion", botanical: "Matricaria recutita infusion", category: "extracts", categoryLabel: "🍃 Herbal Extract", source: "🏔️ Solukhumbu Valleys, Nepal", skinType: "Sensitive • Sunburn • Irritated Skin", desc: "Slow-infused in organic cold-pressed oils. Calms redness, promotes skin cell healing, and repairs environmental stress.", summary: "Whole chamomile flowers slow-infused in organic carrier oils under gentle warmth. Captures water- and oil-soluble active compounds to comfort stressed, chafed, or sunburned skin.", benefits: ["Gentle oil infusion packed with calming bioflavonoids", "Accelerates repair of windburn, sunburn, and minor scrapes", "Soothes skin tight feeling after sun or cold exposure", "100% natural infusion with zero chemical solvents"], tags: ["Slow-Infused", "Bioflavonoid Rich", "Sunburn Repair"] },
+      { id: 217, name: "Calendula Officinalis Flower Infusion", botanical: "Calendula officinalis", category: "extracts", categoryLabel: "🍃 Herbal Extract", source: "🏔️ Kathmandu Valley & Helambu", skinType: "Damaged • Cracked • Sensitive Skin", desc: "Clinically proven wound-healing botanical. Accelerates skin tissue repair, soothes eczema symptoms, and calms redness.", summary: "Bright orange marigold petals solar-infused in nourishing coconut and jojoba oils. A time-tested botanical extract clinically proven to speed wound healing and repair cracked skin barriers.", benefits: ["Promotes tissue regeneration and wound healing", "Reduces skin redness, itching, and swelling", "Ideal treatment for cracked heels, elbows, and tattoo care", "Rich in carotenoids and soothing triterpenes"], tags: ["Solar Infused", "Wound Repair", "Carotenoid Rich"] },
+      { id: 218, name: "Gotu Kola (Centella Asiatica) Extract", botanical: "Centella asiatica (Ghodtapre)", category: "extracts", categoryLabel: "🍃 Herbal Extract", source: "🏔️ Kaski & Illam, Nepal", skinType: "Aging • Scarred • Loss of Elasticity", desc: "Himalayan Ghodtapre extract rich in asiaticoside. Stimulates collagen synthesis and enhances skin elasticity and firmness.", summary: "Extract of wild Ghodtapre (Centella Asiatica) harvested in damp Himalayan foothills. Concentrated in asiaticoside and madecassic acid to boost skin collagen and repair micro-tears.", benefits: ["Stimulates Type I collagen production for firmer skin", "Accelerates recovery of scars and skin damage", "Improves micro-circulation and skin vitality", "Strengthens fragile dermal layers"], tags: ["Collagen Booster", "Asiaticoside Active", "Firming"] },
+      { id: 219, name: "Wild Seabuckthorn Leaf Extract", botanical: "Hippophae rhamnoides folium", category: "extracts", categoryLabel: "🍃 Herbal Extract", source: "🏔️ Mustang, Nepal", skinType: "All Skin Types • Environmental Defense", desc: "Concentrated flavonoid leaf extract. Protects skin cells against UV stress and environmental pollution while brightening tone.", summary: "Harvested from wild sea buckthorn leaves in high-altitude Mustang. Packed with potent polyphenols and flavonoids that protect skin against free radicals and UV photo-damage.", benefits: ["High antioxidant capacity protecting skin from pollution", "Helps prevent photo-aging and dark spots", "Brightens skin tone for a healthy natural glow", "Sustainably harvested from wild mountain bushes"], tags: ["Flavonoid Rich", "UV Defense", "Glow Boosting"] },
+      { id: 220, name: "Wild Majith (Madder Root) Powder", botanical: "Rubia cordifolia (Majitho)", category: "powders", categoryLabel: "🍵 Herb Powder", source: "🏔️ Sindhupalchok & Gorkha, Nepal", skinType: "Uneven Tone • Hyperpigmented • Dull Skin", desc: "Ayurvedic blood-purifying root powder. Evens out skin complexion, fades dark spots, and reduces skin inflammation.", summary: "Ground from wild Majitho roots gathered in Sindhupalchok and Gorkha. Celebrated in Ayurveda for its blood-cleansing and skin-clarifying properties, fading hyperpigmentation and brightening skin.", benefits: ["Helps fade stubborn dark spots and hyperpigmentation", "Evens out skin tone and complexion clarity", "Contains natural anti-inflammatory compounds", "Sustainably harvested wild Ayurvedic herb"], tags: ["Ayurvedic Herb", "Pigmentation Fade", "Tone Brightening"] },
+      { id: 221, name: "Himalayan Neem Leaf Powder", botanical: "Azadirachta indica", category: "powders", categoryLabel: "🍵 Herb Powder", source: "🏔️ Kavre & Dhading, Nepal", skinType: "Acne-Prone • Oily • Blemish-Prone Skin", desc: "Potent antibacterial and antifungal herb. Deeply clarifies acne-prone skin, purifies pores, and calms breakouts.", summary: "Pure shade-dried neem leaves milled into a fine botanical powder. Packed with nimbidin and nimbin, delivering unmatched antibacterial and antifungal protection for acne-prone skin.", benefits: ["Powerful antibacterial defense against acne-causing bacteria", "Deeply purifies pores and controls excess oil", "Calms inflamed breakouts and prevents new blemishes", "100% pure shade-dried mountain neem"], tags: ["Antibacterial", "Acne Control", "Deep Purifying"] },
+      { id: 222, name: "Multani Mitti & Wild Turmeric Powder", botanical: "Fuller's Earth & Curcuma aromatica", category: "powders", categoryLabel: "🍵 Herb Powder", source: "🏔️ Terai & Palpa, Nepal", skinType: "Oily • Congested Pores • Dull Skin", desc: "Deep cleansing mineral clay blended with wild aromatic turmeric. Draws out impurities, refines pores, and adds radiant warmth.", summary: "Natural Fuller's Earth clay combined with wild-harvested Himalayan aromatic turmeric. Absorbs excess oil, clears out blackheads, and imparts a natural warm glow to skin.", benefits: ["Draws out deep-seated pore impurities and excess sebum", "Turmeric curcuminoids provide anti-inflammatory brightening", "Refines skin texture and tightens enlarged pores", "100% natural mineral and botanical mask component"], tags: ["Deep Detox", "Curcumin Brightening", "Pore Refining"] },
+      { id: 223, name: "Wild Ashwagandha & Licorice Root Powder", botanical: "Withania somnifera & Glycyrrhiza glabra", category: "powders", categoryLabel: "🍵 Herb Powder", source: "🏔️ Makwanpur & Dang, Nepal", skinType: "Stressed • Mature • Discolored Skin", desc: "Adaptogenic herb blend. Revitalizes tired skin cells, reduces stress-induced aging, and gently lightens dark spots.", summary: "Synergistic blend of wild Ashwagandha and Licorice root powders. Ashwagandha protects against environmental stress while Licorice root (Glabridin) inhibits melanin synthesis for an even tone.", benefits: ["Glabridin in licorice gently fades hyperpigmentation", "Adaptogenic ashwagandha protects skin from stress-aging", "Smooths skin texture and enhances skin barrier recovery", "Ayurvedic botanical blend for radiant skin health"], tags: ["Adaptogenic Active", "Glabridin Lightening", "Skin Vitality"] }
+    ];
+
+    let currentCategory = 'all';
+    let searchQuery = '';
+
+    function renderGrid() {
+      const grid = document.getElementById('ing-lib-grid');
+      if (!grid) return;
+
+      let filtered = INGREDIENT_LIBRARY_DATA;
+
+      if (currentCategory !== 'all') {
+        filtered = filtered.filter(item => item.category === currentCategory);
+      }
+
+      if (searchQuery.trim() !== '') {
+        const q = searchQuery.toLowerCase().trim();
+        filtered = filtered.filter(item => 
+          item.name.toLowerCase().includes(q) ||
+          item.botanical.toLowerCase().includes(q) ||
+          item.source.toLowerCase().includes(q) ||
+          item.desc.toLowerCase().includes(q) ||
+          item.tags.some(t => t.toLowerCase().includes(q))
+        );
+      }
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div style="grid-column:1/-1;text-align:center;padding:4rem 1rem;color:var(--muted)">
+            <p style="font-size:2rem;margin-bottom:0.5rem">🍃</p>
+            <h3 style="font-family:'Montserrat',sans-serif;color:var(--ink)">No Botanicals Found</h3>
+            <p style="font-size:0.88rem;margin-top:0.4rem">Try adjusting your search query or switching category tabs.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <div class="ing-lib-card" onclick="openIngredient(${item.id})">
+          <div class="ing-lib-badge">
+            <span>${item.categoryLabel}</span>
+          </div>
+          <h3 class="ing-lib-title">${item.name}</h3>
+          <p class="ing-lib-botanical">${item.botanical}</p>
+          <p class="ing-lib-source">${item.source}</p>
+          <p class="ing-lib-desc">${item.desc}</p>
+          <div class="ing-lib-benefits-list">
+            ${item.tags.map(t => `<span class="ing-lib-tag">✨ ${t}</span>`).join('')}
+          </div>
+          <button class="ing-lib-btn" onclick="event.stopPropagation();openIngredient(${item.id})">
+            Explore Botanical Profile ↗
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function filterIngredientLibrary(cat, btnEl) {
+      currentCategory = cat;
+      const tabs = document.querySelectorAll('.ing-tab');
+      tabs.forEach(t => t.classList.remove('active'));
+
+      if (btnEl) {
+        btnEl.classList.add('active');
+      } else {
+        const matchTab = document.querySelector(`.ing-tab[data-cat="${cat}"]`);
+        if (matchTab) matchTab.classList.add('active');
+      }
+
+      renderGrid();
+    }
+
+    function searchIngredientLibrary(query) {
+      searchQuery = query;
+      renderGrid();
+    }
+
+    function openIngredient(id) {
+      const ing = INGREDIENT_LIBRARY_DATA.find(item => item.id == id);
+      if (!ing) return;
+
+      const overlay = document.getElementById('ing-modal-overlay');
+      const inner = document.getElementById('ing-modal-inner');
+
+      inner.innerHTML = `
+        <button class="ing-modal-close" onclick="closeIngredient()">✕</button>
+        <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.6rem">
+          <span style="font-size:0.75rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--fern);background:var(--pale);padding:0.25rem 0.75rem;border-radius:20px">${ing.categoryLabel}</span>
+          <span style="font-size:0.75rem;color:var(--muted);font-weight:500">${ing.source}</span>
+        </div>
+        <h2 style="font-family:'Montserrat',sans-serif;font-size:1.5rem;font-weight:900;color:var(--ink);margin-bottom:0.2rem;line-height:1.2">${ing.name}</h2>
+        <p style="font-size:0.85rem;color:var(--muted);font-style:italic;margin-bottom:1.2rem">${ing.botanical}</p>
+        <div style="background:var(--parchment);padding:0.9rem 1.1rem;border-radius:12px;border:1px solid var(--border);margin-bottom:1.4rem">
+          <p style="font-size:0.7rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:var(--fern);margin-bottom:0.2rem">Skin Suitability</p>
+          <p style="font-size:0.85rem;color:var(--ink);font-weight:500">${ing.skinType}</p>
+        </div>
+        <p style="font-size:0.88rem;color:var(--text);line-height:1.7;margin-bottom:1.4rem">${ing.summary || ing.desc}</p>
+        <h4 style="font-family:'Montserrat',sans-serif;font-size:0.82rem;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink);margin-bottom:0.7rem">Key Active Benefits</h4>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-bottom:1.6rem">
+          ${ing.benefits ? ing.benefits.map(b => `<li style="font-size:0.84rem;color:var(--text);display:flex;align-items:flex-start;gap:0.5rem"><span style="color:var(--fern);font-weight:bold">✓</span> ${b}</li>`).join('') : ''}
+        </ul>
+        <div style="display:flex;gap:0.8rem">
+          <a href="products.html" class="ing-lib-btn" style="text-decoration:none;display:inline-block;width:auto;padding:0.6rem 1.4rem">Explore Kenne Formulations ↗</a>
+        </div>
+      `;
+
+      overlay.classList.add('on');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeIngredient() {
+      const overlay = document.getElementById('ing-modal-overlay');
+      overlay.classList.remove('on');
+      document.body.style.overflow = '';
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderGrid();
+      const hash = window.location.hash.replace('#', '');
+      if (hash) {
+        if (['butters', 'waxes', 'oils', 'essential_oils', 'extracts', 'powders'].includes(hash)) {
+          filterIngredientLibrary(hash);
+        } else if (hash.startsWith('ing-') || hash.startsWith('ingredient-')) {
+          const id = hash.split('-')[1];
+          if (id) openIngredient(id);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
